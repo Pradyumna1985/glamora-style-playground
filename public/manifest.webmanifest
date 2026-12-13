@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Glamora — Fashion Discovery Hub",
+  "short_name": "Glamora",
+  "description": "Find your vibe. Shop the look.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#fff8f6",
+  "theme_color": "#fff8f6",
+  "categories": ["lifestyle", "shopping"],
+  "icons": [
+    {
+      "src": "./icons/glamora-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/glamora-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/glamora-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
